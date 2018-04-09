@@ -1,3 +1,3 @@
 Welcome to the NHLDataAnalysis wiki!
 
-[View Project](https://github.com/TylerSnow/NHLDataAnalysis/blob/master/NHLDataAnalysisProject.html)
+The project can be viewed in the browser by clicking [here!](https://rawgit.com/TylerSnow/NHLDataAnalysis/master/NHLDataAnalysisProject.html)
